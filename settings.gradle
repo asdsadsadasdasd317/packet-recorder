@@ -4,4 +4,4 @@ pluginManagement {
         gradlePluginPortal()
     }
 }
-rootProject.name = 'miao-chat-mod'
+rootProject.name = 'packet-recorder'
